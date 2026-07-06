@@ -1,0 +1,205 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "step": "cameras",
+      "name": "Outdoor Camera",
+      "slug": "outdoor-camera",
+      "description": "Weather resistant security camera with night vision.",
+      "image": "https://sonyworld.qa/cdn/shop/files/CX64900_right-Mid.jpg?v=1758541529&width=1946",
+      "learnMore": "#",
+      "price": 199.99,
+      "comparePrice": 249.99,
+      "discount": 100,
+      "variants": [
+        {
+          "id": "black",
+          "label": "Black",
+          "image": "https://www.instaxus.com/wp-content/uploads/2024/05/InstaxMiniSE_Blue_HO_sRGB_V1C.png"
+        },
+        {
+          "id": "white",
+          "label": "White",
+          "image": "https://i02.appmifile.com/101_item_sa/04/03/2026/c362691c59f64a50ee9f5b76cb5ef45d.png?thumb=1&f=webp&q=85"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "step": "cameras",
+      "name": "Video Doorbell",
+      "slug": "video-doorbell",
+      "description": "Smart doorbell with HD live view.",
+      "image": "https://sonyworld.qa/cdn/shop/files/CX64900_right-Mid.jpg?v=1758541529&width=1946",
+      "learnMore": "#",
+      "price": 149.99,
+      "comparePrice": null,
+      "discount": null,
+      "variants": [
+        {
+          "id": "black",
+          "label": "Black",
+          "image": "https://www.instaxus.com/wp-content/uploads/2024/05/InstaxMiniSE_Blue_HO_sRGB_V1C.png"
+        },
+        {
+          "id": "white",
+          "label": "White",
+          "image": "https://i02.appmifile.com/101_item_sa/04/03/2026/c362691c59f64a50ee9f5b76cb5ef45d.png?thumb=1&f=webp&q=85"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "step": "plans",
+      "name": "Cam Unlimited",
+      "slug": "professional-monitoring",
+      "description": "24/7 emergency monitoring.",
+      "image": "https://scontent.fcai20-2.fna.fbcdn.net/v/t39.30808-1/285829082_546676810514071_2651697696026083409_n.jpg?stp=dst-jpg_tt6&cstp=mx2047x2047&ctp=s200x200&_nc_cat=105&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4le7f2_lSC0Q7kNvwEBROSl&_nc_oc=AdpLTQhiAgX6b8fqcLQqVB_mFCpLaJ2LNWg9TAF9L8kPXWZ_llfzxGt6Wo6MjnaLDJk&_nc_zt=24&_nc_ht=scontent.fcai20-2.fna&_nc_gid=K7OxnDQurquQkzHYES1SOg&_nc_ss=7c289&oh=00_AQB6habumopVxcTW5tdXzmL1zlensfTW3A415ZKCorgzjA&oe=6A5100AB",
+      "learnMore": "#",
+      "price": 29.99,
+      "comparePrice": 39.99,
+      "discount": 25,
+      "variants": []
+    },
+    {
+      "id": 4,
+      "step": "plans",
+      "name": "Self Monitoring",
+      "slug": "self-monitoring",
+      "description": "Monitor your home yourself.",
+      "image": "https://scontent.fcai20-2.fna.fbcdn.net/v/t39.30808-1/285829082_546676810514071_2651697696026083409_n.jpg?stp=dst-jpg_tt6&cstp=mx2047x2047&ctp=s200x200&_nc_cat=105&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=4le7f2_lSC0Q7kNvwEBROSl&_nc_oc=AdpLTQhiAgX6b8fqcLQqVB_mFCpLaJ2LNWg9TAF9L8kPXWZ_llfzxGt6Wo6MjnaLDJk&_nc_zt=24&_nc_ht=scontent.fcai20-2.fna&_nc_gid=K7OxnDQurquQkzHYES1SOg&_nc_ss=7c289&oh=00_AQB6habumopVxcTW5tdXzmL1zlensfTW3A415ZKCorgzjA&oe=6A5100AB",
+      "learnMore": "#",
+      "price": 12.99,
+      "comparePrice": 14.99,
+      "discount": null,
+      "variants": [
+        
+      ]
+    },
+    {
+      "id": 5,
+      "step": "sensors",
+      "name": "Entry Sensor",
+      "slug": "entry-sensor",
+      "description": "Detects door and window openings.",
+      "image": "https://sonyworld.qa/cdn/shop/files/CX64900_right-Mid.jpg?v=1758541529&width=1946",
+      "learnMore": "#",
+      "price": 19.99,
+      "comparePrice": 24.99,
+      "discount": null,
+      "variants": [{
+          "id": "black",
+          "label": "Black",
+          "image": "https://www.instaxus.com/wp-content/uploads/2024/05/InstaxMiniSE_Blue_HO_sRGB_V1C.png"
+        },
+        {
+          "id": "white",
+          "label": "White",
+          "image": "https://i02.appmifile.com/101_item_sa/04/03/2026/c362691c59f64a50ee9f5b76cb5ef45d.png?thumb=1&f=webp&q=85"
+        }]
+    },
+    {
+      "id": 6,
+      "step": "sensors",
+      "name": "Motion Sensor",
+      "slug": "motion-sensor",
+      "description": "Detects indoor movement.",
+      "image": "https://sonyworld.qa/cdn/shop/files/CX64900_right-Mid.jpg?v=1758541529&width=1946",
+      "learnMore": "#",
+      "price": 29.99,
+      "comparePrice": null,
+      "discount": null,
+      "variants": [{
+          "id": "black",
+          "label": "Black",
+          "image": "https://www.instaxus.com/wp-content/uploads/2024/05/InstaxMiniSE_Blue_HO_sRGB_V1C.png"
+        },
+        {
+          "id": "white",
+          "label": "White",
+          "image": "https://i02.appmifile.com/101_item_sa/04/03/2026/c362691c59f64a50ee9f5b76cb5ef45d.png?thumb=1&f=webp&q=85"
+        }]
+    },
+    {
+      "id": 7,
+      "step": "accessories",
+      "name": "Yard Sign",
+      "slug": "yard-sign",
+      "description": "Show your home is protected.",
+      "image": "https://sonyworld.qa/cdn/shop/files/CX64900_right-Mid.jpg?v=1758541529&width=1946",
+      "learnMore": "#",
+      "price": 9.99,
+      "comparePrice": null,
+      "discount": null,
+      "variants": [{
+          "id": "black",
+          "label": "Black",
+          "image": "https://www.instaxus.com/wp-content/uploads/2024/05/InstaxMiniSE_Blue_HO_sRGB_V1C.png"
+        },
+        {
+          "id": "white",
+          "label": "White",
+          "image": "https://i02.appmifile.com/101_item_sa/04/03/2026/c362691c59f64a50ee9f5b76cb5ef45d.png?thumb=1&f=webp&q=85"
+        }]
+    },
+    {
+      "id": 8,
+      "step": "accessories",
+      "name": "Extra Battery Pack",
+      "slug": "battery-pack",
+      "description": "Backup power for your devices.",
+      "image": "https://sonyworld.qa/cdn/shop/files/CX64900_right-Mid.jpg?v=1758541529&width=1946",
+      "learnMore": "#",
+      "price": 39.99,
+      "comparePrice": 49.99,
+      "discount": 20,
+      "variants": []
+    }
+  ],
+
+  "initialSelections": {
+    "cameras": [
+      {
+        "productId":1,
+        "variantId":"black",
+        "quantity":2
+      },
+      {
+        "productId":2,
+        "variantId":"white",
+        "quantity":1
+      }
+    ],
+    "plans": [
+      {
+        "productId": 3
+      }
+    ],
+    "sensors": [
+      {
+        "productId":6,
+        "variantId":"black",
+        "quantity":2
+      }
+    ],
+    "accessories": [
+      {
+        "productId": 7,
+        "variantId":"black",
+        "quantity": 1
+      }
+    ]
+  },
+
+  "summary": {
+    "shipping": {
+      "image": "https://icones.pro/wp-content/uploads/2021/11/icone-vert-de-camion-d-expedition-et-de-livraison.png",
+      "title": "Fast Shipping",
+      "price": 5.99,
+      "discount": 100
+    },
+    "financing": {
+      "title": "as low as $19.19/mo"
+    }
+  }
+}
