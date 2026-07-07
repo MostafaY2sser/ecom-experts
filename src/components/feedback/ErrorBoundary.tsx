@@ -1,4 +1,4 @@
-import React, { Component, ErrorInfo, ReactNode } from 'react';
+import  { Component, ErrorInfo, ReactNode } from 'react';
 import { AlertOctagon, RotateCw, Home, ChevronRight, ChevronDown } from 'lucide-react';
 
 interface Props {

@@ -1,5 +1,6 @@
 import { create } from "zustand";
 import { toast } from "sonner";
+import { InitialSelections } from "@/types/bundle";
 
 export type SelectedItem = {
     productId: number;
@@ -7,14 +8,6 @@ export type SelectedItem = {
     variantId: string;
 };
 
-type InitialSelections = {
-    cameras: SelectedItem[];
-    sensors: SelectedItem[];
-    accessories: SelectedItem[];
-    plans: {
-        productId: number;
-    }[];
-};
 
 type BundleStore = {
     items: SelectedItem[];
@@ -110,25 +103,36 @@ export const useBundleStore = create<BundleStore>((set, get) => ({
 
     // initialize selected items and plan from api :-----
     initialize: (data) => {
-         const saved = localStorage.getItem("bundle-storage"); 
+    const saved = localStorage.getItem("bundle-storage");
 
-         if (saved) { 
-            const parsed = JSON.parse(saved); 
-        
-            set({ 
-                initialized: true, 
-                items: parsed.items, 
-                selectedPlanId: parsed.selectedPlanId, 
-            });
-                return; 
-        } 
-        
-        set({ 
-            initialized: true, 
-            items: [ ...data.cameras, ...data.sensors, ...data.accessories, ], 
-            selectedPlanId: data.plans[0]?.productId ?? null, 
-        }); 
-    },
+    if (saved) {
+        const parsed = JSON.parse(saved);
+
+        set({
+            initialized: true,
+            items: parsed.items,
+            selectedPlanId: parsed.selectedPlanId,
+        });
+
+        return;
+    }
+
+    const items: SelectedItem[] = [
+        ...data.cameras,
+        ...data.sensors,
+        ...data.accessories,
+    ].map((item) => ({
+        productId: item.productId,
+        quantity: item.quantity ?? 1,
+        variantId: item.variantId ?? "",
+    }));
+
+    set({
+        initialized: true,
+        items,
+        selectedPlanId: data.plans[0]?.productId ?? null,
+    });
+},
 
 
     // Save bundle :-----

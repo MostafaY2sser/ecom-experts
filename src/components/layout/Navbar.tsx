@@ -1,4 +1,3 @@
-import { useCartStore } from "@/store/useCartStore";
 import { ShoppingCart, Heart, Search, User, Globe } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -9,11 +8,7 @@ const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
    const { t, i18n } = useTranslation();
 
-  const { cart } = useCartStore();
-  const totalItems = cart.reduce(
-      (sum, item) => sum + item.cartQuantity,
-      0
-  );
+  
 
   const toggleLanguage = () => {
     const nextLang = i18n.language === 'ar' ? 'en' : 'ar';
@@ -93,7 +88,7 @@ const Navbar = () => {
           <Link to={'/shopping-cart'} className="relative flex h-11 w-11 items-center justify-center rounded-full hover:bg-gray-100 transition">
             <ShoppingCart size={20} className="text-primary" />
             <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs text-white">
-              {totalItems}
+              2
             </span>
           </Link>
 

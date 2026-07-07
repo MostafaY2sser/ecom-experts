@@ -6,6 +6,12 @@ The application provides a multi-step bundle builder experience with a live revi
 
 ---
 
+## 🚀 Live Demo
+
+**Application:** https://your-project.vercel.app
+
+---
+
 ## Features
 
 - Multi-step accordion bundle builder (4 steps)

@@ -2,7 +2,7 @@ import StepAccordionItem from "./StepAccordionItem";
 import { useProducts } from "@/hooks/useProducts";
 import { useMemo, useState } from "react";
 import { useBundleStore } from "@/store/useBundleStore";
-import {steps} from "@/data/steos";
+import {steps} from "@/data/steps";
 
 
 const StepAccordion = () => {
