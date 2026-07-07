@@ -8,7 +8,7 @@ The application provides a multi-step bundle builder experience with a live revi
 
 ## 🚀 Live Demo
 
-**Application:** https://your-project.vercel.app
+**Application:** https://throbbing-surf-4169.mostafayasser33mhy.workers.dev
 
 ---
 
